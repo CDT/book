@@ -16,7 +16,6 @@ Put each knowledge point in its own UTF-8 XHTML file under `cards/`. Keep the te
 | --- | --- |
 | English and Japanese vocabulary | `cards/vocabulary/` |
 | Citations | `cards/citations/` |
-| Philosophy and history | `cards/knowledge/` |
 
 Use [the first vocabulary card](cards/vocabulary/remuneration.xhtml) for the source structure and shared web stylesheet. Give each card its own title, set both `lang` and `xml:lang` to the card’s language (for example, `ja` for Japanese). Save card images under `cards/images/` and reference them with relative paths and descriptive alt text.
 
@@ -41,6 +40,6 @@ files locally, run `python build_epub.py && python build_site.py`.
 
 ## Deck contents
 
-The 247-card deck includes 17 English vocabulary cards and 30 illustrated selections from 《增广贤文》 restored from the original X3 EPUB. It also includes 50 dated events in Chinese history in Chinese, 50 dated events in world history in English, and 100 excerpts from classical Chinese poetry and prose with their attributions. Each event and excerpt has its own grayscale illustration.
+The 158-card deck includes 28 illustrated English vocabulary cards, 30 illustrated selections from 《增广贤文》, and 100 excerpts from classical Chinese poetry and prose with their attributions.
 
 The web viewer and EPUB number cards in source file order before shuffling. The web navigation counter shows your position in the current shuffle.
